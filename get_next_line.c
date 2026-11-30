@@ -19,7 +19,7 @@ char	*get_content(int fd, char *content)
 
 	if (content && nstrchr(content))
 		return (content);
-	buff = malloc(BUFFER_SIZE + 1);
+	buff = malloc((size_t)(BUFFER_SIZE)-1 + 1);
 	readedbytes = 1;
 	while (buff && readedbytes > 0 && (!content || !nstrchr(content)))
 	{
@@ -65,7 +65,7 @@ char	*update_content(char *content)
 	i = 0;
 	while (content[i] && content[i] != '\n')
 		i++;
-	if (!content[i])
+	if (!content[i] || !content[i + 1])
 	{
 		free(content);
 		return (NULL);
