@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line_bonus.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By : ahmelamr <ahmelamr@student.1337.ma>        +#+  +:+       +#+       */
+/*   By: ahmelamr <ahmelamr@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 20:59:42 by ahmelamr          #+#    #+#             */
 /*   Updated: 2026/11/21 05:19:22 by ahmelamr         ###   ########.fr       */
